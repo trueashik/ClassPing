@@ -1,0 +1,21 @@
+[debug] [2026-04-09T10:08:47.820Z] ----------------------------------------------------------------------
+[debug] [2026-04-09T10:08:47.822Z] Command:       D:\modules\node.exe C:\Users\ashik\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --project classping-hack
+[debug] [2026-04-09T10:08:47.823Z] CLI Version:   15.13.0
+[debug] [2026-04-09T10:08:47.823Z] Platform:      win32
+[debug] [2026-04-09T10:08:47.823Z] Node Version:  v24.13.1
+[debug] [2026-04-09T10:08:47.823Z] Time:          Thu Apr 09 2026 15:38:47 GMT+0530 (India Standard Time)
+[debug] [2026-04-09T10:08:47.823Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-09T10:08:48.781Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-09T10:08:48.781Z] > authorizing via signed-in user (ashikahmed05321@gmail.com)
+[debug] [2026-04-09T10:08:48.781Z] [iam] checking project classping-hack for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get","firebase.projects.update","firebaseauth.configs.update","firebasehosting.sites.update"]
+[debug] [2026-04-09T10:08:48.782Z] Checked if tokens are valid: false, expires at: 1775730093113
+[debug] [2026-04-09T10:08:48.782Z] Checked if tokens are valid: false, expires at: 1775730093113
+[debug] [2026-04-09T10:08:48.782Z] > refreshing access token with scopes: []
+[debug] [2026-04-09T10:08:48.783Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-04-09T10:08:48.783Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-04-09T10:08:49.161Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-04-09T10:08:49.161Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-04-09T10:08:49.181Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/classping-hack:testIamPermissions [none]
+[debug] [2026-04-09T10:08:49.181Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/classping-hack:testIamPermissions  x-goog-user-project=classping-hack
+[debug] [2026-04-09T10:08:49.181Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/classping-hack:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get","firebase.projects.update","firebaseauth.configs.update","firebasehosting.sites.update"]}
